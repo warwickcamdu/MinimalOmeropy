@@ -34,19 +34,23 @@ Start the notebook with `jupyter notebook`.
 
 ### Maximum intensity projection
 
-Use `mip_to_omero.py` to create a maximum intensity projection:
+Use `mip_from_omero.py` to create a maximum intensity projection:
 
 ```sh
 # Save locally as TIFF
-python mip_to_omero.py USERNAME IMAGE_ID --filename projection.tif
+python mip_from_omero.py USERNAME IMAGE_ID --filename projection.tif
 
 #e.g.
-python mip_to_omero.py public 178477 --filename projection.tif
+python mip_from_omero.py public 178477 --filename projection.tif
 
 # Save a new 2D image back to OMERO
-python mip_to_omero.py USERNAME IMAGE_ID
+python mip_from_omero.py USERNAME IMAGE_ID
 ```
 You will be prompted to enter a password.
 
 Use `--channel CHANNEL` and `--timepoint TIMEPOINT` to select a channel and timepoint. The default is channel 0 and timepoint 0. Use `--host` and `--port` to select a different server.
+
+## AI declaration
+Github Copilot used to craete documentation and translate error messages
+
 
