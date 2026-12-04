@@ -1,0 +1,5 @@
+zeroc-ice @ https://github.com/glencoesoftware/zeroc-ice-py-macos-universal2/releases/download/20261011/zeroc_ice-3.6.5-cp312-cp312-macosx_11_0_universal2.whl
+omero-py==5.23.0
+numpy==2.5.5
+matplotlib==3.11.2
+notebook==7.6.6

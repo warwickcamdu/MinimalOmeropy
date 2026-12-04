@@ -1,29 +1,32 @@
 # MinimalOmeropy
 
-Created for Image Analysis and Computing Drop In 27/01/2021.
-To demonstrate how to connect to OMERO from python and some basic tools.
+Connect to OMERO using Python and inspect image data.
 
-### Install packages, conda:
+Requires Python 3.12. macOS requires version 11 or later; Windows requires the Visual C++ 14 Redistributable.
 
-For omero-py only:\
-conda create -n myenv -c ome python=3.8 omero-py\
-conda activate myenv
+### Setup
 
-Additional:\
-conda install -c conda-forge notebook\
-conda install scipy\
-conda install matplotlib
+Linux:
 
-### Install packages, venv:
+```sh
+python3.12 -m venv .venv && source .venv/bin/activate
+python -m pip install -r requirements_linux.txt
+```
 
-For omero-py only:\
-python3 -m venv myenv\
-. myenv/bin/activate\
-pip install omero-py==5.8.1\
+macOS:
 
-Additional:\
-pip install notebook\
-pip install matplotlib\
+```sh
+python3.12 -m venv .venv && source .venv/bin/activate
+python -m pip install -r requirements_mac.txt
+```
 
-### Start jupyter notebook
-jupyter notebook
+Windows (PowerShell):
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements_win.txt
+```
+
+Start the notebook with `jupyter notebook`.
+
