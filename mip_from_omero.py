@@ -107,6 +107,7 @@ def parse_args():
     parser.add_argument("--timepoint", type=int, default=0, help="Timepoint index (default: 0)")
     parser.add_argument("--host", default="camdu.warwick.ac.uk", help="OMERO server host")
     parser.add_argument("--port", type=int, default=4064, help="OMERO server port")
+    parser.add_argument("--password", default="public", help="OMERO password")
     return parser.parse_args()
 
 
@@ -117,7 +118,12 @@ def main():
         unavailable.
     """
     args = parse_args()
-    password = getpass.getpass("Password: ")
+    
+    if args.username != "public":
+        password = getpass.getpass("Password: ")
+    else:
+        password = args.password
+        
 
     connection = BlitzGateway(
         args.username,
